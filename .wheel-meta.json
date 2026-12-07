@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1115,
+  "structure": "umbrella",
+  "slug": "evchargerinstallationbrisbane-111",
+  "project": "ev-charger-installation-brisbane-budget-tips-4020f2a8050d4b4f0d",
+  "parent_t1_ref": "evchargerinstallationbrisbane-155",
+  "node_role": "feeder",
+  "money_target": "evchargerinstallationbrisbane.au",
+  "primary_kw": "ev charger installation brisbane budget tips",
+  "intended_url": "https://aumedia.neocities.org/ev-charger-installation-brisbane-budget-tips-4020f2a8050d4b4f0d/",
+  "tier": "T2",
+  "writeback_nonce": "d9ae1642b849f59e",
+  "links": [
+    {
+      "target_url": "http://ev-charger-installation-brisbane-faq-e217c4ffc51e299f94233b2235.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "ev charger installation brisbane faq",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
